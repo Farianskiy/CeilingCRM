@@ -1,0 +1,11 @@
+.git
+.gitignore
+.vs
+.vscode
+.idea
+**/bin
+**/obj
+frontend/node_modules
+frontend/dist
+README.md
+
